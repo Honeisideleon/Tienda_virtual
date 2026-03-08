@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Tienda de Ropa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Tienda Fashion Style</h1>
+<button onclick="mostrarCarrito()">🛒 Ver Carrito</button>
+</header>
+
+<section class="productos">
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+<h3>Camisa Casual</h3>
+<p>$20</p>
+<button onclick="agregarCarrito('Camisa Casual',20)">Agregar</button>
+</div>
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+<h3>Pantalón Jeans</h3>
+<p>$35</p>
+<button onclick="agregarCarrito('Pantalón Jeans',35)">Agregar</button>
+</div>
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475">
+<h3>Chaqueta</h3>
+<p>$50</p>
+<button onclick="agregarCarrito('Chaqueta',50)">Agregar</button>
+</div>
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
+<h3>Zapatos</h3>
+<p>$45</p>
+<button onclick="agregarCarrito('Zapatos',45)">Agregar</button>
+</div>
+
+</section>
+
+<div id="carrito" class="carrito">
+<h2>Carrito de Compras</h2>
+
+<ul id="listaCarrito"></ul>
+
+<p id="total"></p>
+
+<button onclick="pagar()">Pagar</button>
+<button onclick="cerrarCarrito()">Cerrar</button>
+
+</div>
+
+<div id="ticket" class="ticket"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
